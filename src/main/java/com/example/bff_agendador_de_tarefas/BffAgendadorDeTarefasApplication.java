@@ -2,8 +2,10 @@ package com.example.bff_agendador_de_tarefas;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
 
 @SpringBootApplication
+@EnableFeignClients
 public class BffAgendadorDeTarefasApplication {
 
 	public static void main(String[] args) {
